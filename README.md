@@ -17,7 +17,7 @@
 ### Telegram公告频道: [https://t.me/flybitvpn](https://t.me/flybitvpn)
 ### Telegram讨论群组: [https://t.me/flybitvip](https://t.me/flybitvip)
 ### 可用地址1：[https://888.fastfastfast.buzz](http://888.fastfastfast.buzz)
-### 可用地址2：[https://666.fastfastfast.best](https://666.fastfastfast.best)
+### 可用地址2：[https://best.bestbestbestbest.best](https://best.bestbestbestbest.best)
 
 
 ---
